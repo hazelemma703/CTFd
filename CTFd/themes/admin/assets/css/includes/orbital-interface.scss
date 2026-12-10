@@ -23,7 +23,11 @@ body {
 body {
   position: relative;
   isolation: isolate;
-  background-image: radial-gradient(ellipse at 50% 4%, rgba(46, 82, 125, 0.16), transparent 39rem);
+  background-image: radial-gradient(
+    ellipse at 50% 4%,
+    rgba(46, 82, 125, 0.16),
+    transparent 39rem
+  );
   font-family: "Lato", "LatoOffline", sans-serif;
   font-size: 1rem;
   line-height: 1.55;
@@ -91,7 +95,9 @@ main {
 .navbar .nav-link {
   color: #c2d0df !important;
   font-size: 0.86rem;
-  transition: color 140ms ease, background-color 140ms ease;
+  transition:
+    color 140ms ease,
+    background-color 140ms ease;
 }
 
 .navbar .nav-link:hover,
@@ -203,7 +209,10 @@ textarea:focus {
   min-height: 2.65rem;
   border-radius: 0.4rem;
   font-weight: 700;
-  transition: transform 150ms ease, background-color 150ms ease, border-color 150ms ease;
+  transition:
+    transform 150ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease;
 }
 
 .btn:active {
@@ -305,7 +314,11 @@ tbody tr:hover {
 
 /* Neon-glass surfaces and angular controls, tuned to the shared orbital-blue palette. */
 .navbar.fixed-top {
-  background: linear-gradient(105deg, rgba(7, 11, 16, 0.98), rgba(13, 25, 39, 0.94)) !important;
+  background: linear-gradient(
+    105deg,
+    rgba(7, 11, 16, 0.98),
+    rgba(13, 25, 39, 0.94)
+  ) !important;
   backdrop-filter: blur(16px) saturate(135%);
 }
 
@@ -314,14 +327,24 @@ tbody tr:hover {
 .dropdown-menu,
 .list-group-item {
   border-color: rgba(147, 189, 241, 0.24);
-  background-image: linear-gradient(145deg, rgba(31, 53, 77, 0.48), rgba(9, 15, 23, 0.96) 62%);
-  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.24), inset 0 1px rgba(194, 221, 255, 0.07);
+  background-image: linear-gradient(
+    145deg,
+    rgba(31, 53, 77, 0.48),
+    rgba(9, 15, 23, 0.96) 62%
+  );
+  box-shadow:
+    0 18px 48px rgba(0, 0, 0, 0.24),
+    inset 0 1px rgba(194, 221, 255, 0.07);
   backdrop-filter: blur(14px) saturate(125%);
 }
 
 .card-header,
 .card-footer {
-  background: linear-gradient(100deg, rgba(39, 67, 98, 0.58), rgba(19, 31, 46, 0.76));
+  background: linear-gradient(
+    100deg,
+    rgba(39, 67, 98, 0.58),
+    rgba(19, 31, 46, 0.76)
+  );
 }
 
 .btn-primary,
@@ -330,15 +353,22 @@ tbody tr:hover {
   position: relative;
   border-color: rgba(194, 221, 255, 0.68);
   background-image: linear-gradient(115deg, #668fbe, #93bdf1 56%, #c2ddff);
-  box-shadow: 0 6px 20px rgba(81, 140, 204, 0.22), inset 0 1px rgba(255, 255, 255, 0.34);
-  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+  box-shadow:
+    0 6px 20px rgba(81, 140, 204, 0.22),
+    inset 0 1px rgba(255, 255, 255, 0.34);
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    filter 180ms ease;
 }
 
 .btn-primary:hover,
 .btn-info:hover,
 .btn-outlined:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 28px rgba(81, 140, 204, 0.34), inset 0 1px rgba(255, 255, 255, 0.42);
+  box-shadow:
+    0 10px 28px rgba(81, 140, 204, 0.34),
+    inset 0 1px rgba(255, 255, 255, 0.42);
   filter: brightness(1.08);
 }
 
@@ -355,7 +385,9 @@ tbody tr:hover {
 
 .btn-success:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 28px rgba(48, 175, 120, 0.3), inset 0 1px rgba(255, 255, 255, 0.42);
+  box-shadow:
+    0 10px 28px rgba(48, 175, 120, 0.3),
+    inset 0 1px rgba(255, 255, 255, 0.42);
 }
 
 .form-control,
@@ -363,20 +395,33 @@ tbody tr:hover {
 input,
 select,
 textarea {
-  background-image: linear-gradient(145deg, rgba(27, 45, 65, 0.62), rgba(8, 14, 21, 0.94));
+  background-image: linear-gradient(
+    145deg,
+    rgba(27, 45, 65, 0.62),
+    rgba(8, 14, 21, 0.94)
+  );
   box-shadow: inset 0 1px rgba(194, 221, 255, 0.06);
 }
 
 .form-control:focus,
 .custom-select:focus {
-  box-shadow: 0 0 0 1px rgba(194, 221, 255, 0.35), 0 0 24px rgba(102, 157, 218, 0.19);
+  box-shadow:
+    0 0 0 1px rgba(194, 221, 255, 0.35),
+    0 0 24px rgba(102, 157, 218, 0.19);
 }
 
 @supports (clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%)) {
   .btn-primary,
   .btn-info,
   .btn-outlined {
-    clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+    clip-path: polygon(
+      0 0,
+      calc(100% - 10px) 0,
+      100% 10px,
+      100% 100%,
+      10px 100%,
+      0 calc(100% - 10px)
+    );
   }
 }
 
