@@ -37,7 +37,7 @@ services:
       default:
       internal:
 
-  # Ajusta los permisos de los bind mounts al usuario de la imagen (uid 1001)
+        # Permisos de los bind mounts al usuario de la imagen (uid 1001)
   permissions:
     image: alpine:3.23
     user: root
@@ -71,13 +71,13 @@ services:
     networks:
       internal:
     healthcheck:
-      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      test: [ "CMD", "healthcheck.sh", "--connect", "--innodb_initialized" ]
       interval: 10s
       timeout: 5s
       retries: 10
       start_period: 30s
     # This command is required to set important mariadb defaults
-    command: [mysqld, --character-set-server=utf8mb4, --collation-server=utf8mb4_unicode_ci, --wait_timeout=28800, --log-warnings=0]
+    command: [ mysqld, --character-set-server=utf8mb4, --collation-server=utf8mb4_unicode_ci, --wait_timeout=28800, --log-warnings=0 ]
 
   cache:
     image: redis:7-alpine
@@ -92,8 +92,7 @@ networks:
   internal:
     internal: true
 
-# Configuración de nginx embebida (equivalente a conf/nginx/http.conf).
-# Los `$$` escapan las variables de nginx frente a la interpolación de Compose.
+# Configuración nginx embebida (equivalente a conf/nginx/http.conf).
 configs:
   nginx_conf:
     content: |
