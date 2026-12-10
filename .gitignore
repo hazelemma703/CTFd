@@ -96,3 +96,6 @@ CTFd/themes/*
 
 # Graphify
 graphify-out/
+
+# Variables de entorno de despliegue (secretos)
+.env
