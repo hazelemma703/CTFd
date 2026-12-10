@@ -1,15 +1,15 @@
 {
   "_CommentBox-!~{00p}~.js": {
-    "file": "assets/CommentBox-eCEym-Uz.css",
+    "file": "assets/CommentBox-CZ8OEr5k.css",
     "src": "_CommentBox-!~{00p}~.js"
   },
-  "_CommentBox-BllyGT0a.js": {
-    "file": "assets/CommentBox-BllyGT0a.js",
+  "_CommentBox-AtitwhIg.js": {
+    "file": "assets/CommentBox-AtitwhIg.js",
     "imports": [
       "assets/js/pages/main.js"
     ],
     "css": [
-      "assets/CommentBox-eCEym-Uz.css"
+      "assets/CommentBox-CZ8OEr5k.css"
     ]
   },
   "_echarts-l0sNRNKZ.js": {
@@ -74,16 +74,16 @@
     ]
   },
   "assets/js/pages/challenge.js": {
-    "file": "assets/pages/challenge-BLWOQwtS.js",
+    "file": "assets/pages/challenge-D7J3z77L.js",
     "src": "assets/js/pages/challenge.js",
     "isEntry": true,
     "imports": [
       "assets/js/pages/main.js",
       "_tab-D0wEAxHw.js",
-      "_CommentBox-BllyGT0a.js"
+      "_CommentBox-AtitwhIg.js"
     ],
     "css": [
-      "assets/challenge-CXR6NgwX.css"
+      "assets/challenge-Drt7zm1v.css"
     ]
   },
   "assets/js/pages/challenges.js": {
@@ -105,13 +105,13 @@
     ]
   },
   "assets/js/pages/editor.js": {
-    "file": "assets/pages/editor-QgeH60Ao.js",
+    "file": "assets/pages/editor-CgCZetkE.js",
     "src": "assets/js/pages/editor.js",
     "isEntry": true,
     "imports": [
       "assets/js/pages/main.js",
       "_htmlmixed-C-6c1Gqe.js",
-      "_CommentBox-BllyGT0a.js"
+      "_CommentBox-AtitwhIg.js"
     ]
   },
   "assets/js/pages/main.js": {
@@ -177,13 +177,13 @@
     ]
   },
   "assets/js/pages/team.js": {
-    "file": "assets/pages/team-Bm3eLSha.js",
+    "file": "assets/pages/team-Do74GVt1.js",
     "src": "assets/js/pages/team.js",
     "isEntry": true,
     "imports": [
       "assets/js/pages/main.js",
       "_graphs-ma8E2-uE.js",
-      "_CommentBox-BllyGT0a.js",
+      "_CommentBox-AtitwhIg.js",
       "_echarts.common-DJSOeWKd.js"
     ]
   },
@@ -196,13 +196,13 @@
     ]
   },
   "assets/js/pages/user.js": {
-    "file": "assets/pages/user-uLjure3H.js",
+    "file": "assets/pages/user-Ce2EXRV6.js",
     "src": "assets/js/pages/user.js",
     "isEntry": true,
     "imports": [
       "assets/js/pages/main.js",
       "_graphs-ma8E2-uE.js",
-      "_CommentBox-BllyGT0a.js",
+      "_CommentBox-AtitwhIg.js",
       "_echarts.common-DJSOeWKd.js"
     ]
   },
